@@ -1,7 +1,5 @@
 # Amazon-Sales-Excel-Analysis
 
-# Amazon Sales Analysis Dashboard (Excel)
-
 ## About the Project
 
 This is my first Data Analytics project, developed as part of my internship.
